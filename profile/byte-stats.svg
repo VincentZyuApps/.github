@@ -35,8 +35,8 @@
 <rect class="bg" width="480" height="1486" rx="10"/>
 <text class="title title-anim" x="20" y="30">📊 VincentZyuApps · 不同语言的代码字节数占比捏</text>
 <text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 15.0 MB 代码</text>
-<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-16 16:25:52 (UTC)</text>
-<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-17 00:25:52 (UTC+8)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-16 23:37:58 (UTC)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-17 07:37:58 (UTC+8)</text>
 <clipPath id="top-bar-clip">
   <rect x="20" y="100" width="440" height="12" rx="6"/>
 </clipPath>
@@ -57,10 +57,10 @@
 <rect x="333.2" y="100" width="0" height="12" fill="#178600">
   <animate attributeName="width" from="0" to="18.5" dur="0.6s" begin="0.50s" fill="freeze" />
 </rect>
-<rect x="351.8" y="100" width="0" height="12" fill="#292929">
+<rect x="351.7" y="100" width="0" height="12" fill="#292929">
   <animate attributeName="width" from="0" to="15.8" dur="0.6s" begin="0.55s" fill="freeze" />
 </rect>
-<rect x="367.5" y="100" width="0" height="12" fill="#dea584">
+<rect x="367.6" y="100" width="0" height="12" fill="#dea584">
   <animate attributeName="width" from="0" to="15.5" dur="0.6s" begin="0.60s" fill="freeze" />
 </rect>
 <rect x="383.0" y="100" width="0" height="12" fill="#f34b7d">
@@ -207,7 +207,7 @@
   <text class="lang-name" x="44" y="332.0">JSON</text>
   <rect class="bar-bg" x="120" y="316.0" width="290" height="24"/>
   <rect x="120" y="316.0" width="0" height="24" rx="4" fill="#292929" opacity="0.85">
-    <animate attributeName="width" from="0" to="29.0" dur="0.8s" begin="0.9s" fill="freeze" />
+    <animate attributeName="width" from="0" to="29.1" dur="0.8s" begin="0.9s" fill="freeze" />
   </rect>
   <text x="460" y="328.0" class="lang-pct" dominant-baseline="central" text-anchor="end">3.6%</text>
 </g>
