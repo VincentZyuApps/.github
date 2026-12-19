@@ -34,9 +34,9 @@
 </defs>
 <rect class="bg" width="480" height="1486" rx="10"/>
 <text class="title title-anim" x="20" y="30">📊 VincentZyuApps · 不同语言的代码字节数占比捏</text>
-<text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 15.5 MB 代码</text>
-<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-19 02:54:55 (UTC)</text>
-<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-19 10:54:55 (UTC+8)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 15.6 MB 代码</text>
+<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-19 08:45:35 (UTC)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-19 16:45:35 (UTC+8)</text>
 <clipPath id="top-bar-clip">
   <rect x="20" y="100" width="440" height="12" rx="6"/>
 </clipPath>
@@ -49,37 +49,37 @@
   <animate attributeName="width" from="0" to="68.6" dur="0.6s" begin="0.35s" fill="freeze" />
 </rect>
 <rect x="241.5" y="100" width="0" height="12" fill="#083fa1">
-  <animate attributeName="width" from="0" to="65.7" dur="0.6s" begin="0.40s" fill="freeze" />
+  <animate attributeName="width" from="0" to="65.6" dur="0.6s" begin="0.40s" fill="freeze" />
 </rect>
 <rect x="307.1" y="100" width="0" height="12" fill="#f1e05a">
-  <animate attributeName="width" from="0" to="22.4" dur="0.6s" begin="0.45s" fill="freeze" />
+  <animate attributeName="width" from="0" to="22.6" dur="0.6s" begin="0.45s" fill="freeze" />
 </rect>
-<rect x="329.5" y="100" width="0" height="12" fill="#292929">
-  <animate attributeName="width" from="0" to="22.1" dur="0.6s" begin="0.50s" fill="freeze" />
+<rect x="329.7" y="100" width="0" height="12" fill="#292929">
+  <animate attributeName="width" from="0" to="22.0" dur="0.6s" begin="0.50s" fill="freeze" />
 </rect>
-<rect x="351.6" y="100" width="0" height="12" fill="#178600">
+<rect x="351.7" y="100" width="0" height="12" fill="#178600">
   <animate attributeName="width" from="0" to="17.9" dur="0.6s" begin="0.55s" fill="freeze" />
 </rect>
-<rect x="369.5" y="100" width="0" height="12" fill="#dea584">
+<rect x="369.6" y="100" width="0" height="12" fill="#dea584">
   <animate attributeName="width" from="0" to="15.0" dur="0.6s" begin="0.60s" fill="freeze" />
 </rect>
-<rect x="384.5" y="100" width="0" height="12" fill="#f34b7d">
+<rect x="384.6" y="100" width="0" height="12" fill="#f34b7d">
   <animate attributeName="width" from="0" to="13.4" dur="0.6s" begin="0.65s" fill="freeze" />
 </rect>
 <rect x="398.0" y="100" width="0" height="12" fill="#00B4AB">
   <animate attributeName="width" from="0" to="13.1" dur="0.6s" begin="0.70s" fill="freeze" />
 </rect>
-<rect x="411.1" y="100" width="0" height="12" fill="#563d7c">
+<rect x="411.2" y="100" width="0" height="12" fill="#563d7c">
   <animate attributeName="width" from="0" to="10.9" dur="0.6s" begin="0.75s" fill="freeze" />
 </rect>
 <rect x="422.0" y="100" width="0" height="12" fill="#00ADD8">
   <animate attributeName="width" from="0" to="8.8" dur="0.6s" begin="0.80s" fill="freeze" />
 </rect>
-<rect x="430.8" y="100" width="0" height="12" fill="#e34c26">
-  <animate attributeName="width" from="0" to="6.6" dur="0.6s" begin="0.85s" fill="freeze" />
+<rect x="430.9" y="100" width="0" height="12" fill="#e34c26">
+  <animate attributeName="width" from="0" to="6.5" dur="0.6s" begin="0.85s" fill="freeze" />
 </rect>
 <rect x="437.4" y="100" width="0" height="12" fill="#cb171e">
-  <animate attributeName="width" from="0" to="4.9" dur="0.6s" begin="0.90s" fill="freeze" />
+  <animate attributeName="width" from="0" to="4.8" dur="0.6s" begin="0.90s" fill="freeze" />
 </rect>
 <rect x="442.2" y="100" width="0" height="12" fill="#000080">
   <animate attributeName="width" from="0" to="4.5" dur="0.6s" begin="0.95s" fill="freeze" />
@@ -164,14 +164,14 @@
   <rect x="120" y="146.0" width="0" height="24" rx="4" fill="#3178c6" opacity="0.85">
     <animate attributeName="width" from="0" to="290.0" dur="0.8s" begin="0.4s" fill="freeze" />
   </rect>
-  <text x="460" y="158.0" class="lang-pct" dominant-baseline="central" text-anchor="end">34.8%</text>
+  <text x="460" y="158.0" class="lang-pct" dominant-baseline="central" text-anchor="end">34.7%</text>
 </g>
 <g class="row" style="animation-delay: 0.5s;">
   <circle cx="30" cy="192.0" r="6" fill="#3572A5"/>
   <text class="lang-name" x="44" y="196.0">Python</text>
   <rect class="bar-bg" x="120" y="180.0" width="290" height="24"/>
   <rect x="120" y="180.0" width="0" height="24" rx="4" fill="#3572A5" opacity="0.85">
-    <animate attributeName="width" from="0" to="130.0" dur="0.8s" begin="0.5s" fill="freeze" />
+    <animate attributeName="width" from="0" to="130.1" dur="0.8s" begin="0.5s" fill="freeze" />
   </rect>
   <text x="460" y="192.0" class="lang-pct" dominant-baseline="central" text-anchor="end">15.6%</text>
 </g>
@@ -180,7 +180,7 @@
   <text class="lang-name" x="44" y="230.0">Markdown</text>
   <rect class="bar-bg" x="120" y="214.0" width="290" height="24"/>
   <rect x="120" y="214.0" width="0" height="24" rx="4" fill="#083fa1" opacity="0.85">
-    <animate attributeName="width" from="0" to="124.6" dur="0.8s" begin="0.6s" fill="freeze" />
+    <animate attributeName="width" from="0" to="124.5" dur="0.8s" begin="0.6s" fill="freeze" />
   </rect>
   <text x="460" y="226.0" class="lang-pct" dominant-baseline="central" text-anchor="end">14.9%</text>
 </g>
@@ -189,7 +189,7 @@
   <text class="lang-name" x="44" y="264.0">JavaScript</text>
   <rect class="bar-bg" x="120" y="248.0" width="290" height="24"/>
   <rect x="120" y="248.0" width="0" height="24" rx="4" fill="#f1e05a" opacity="0.85">
-    <animate attributeName="width" from="0" to="42.5" dur="0.8s" begin="0.7s" fill="freeze" />
+    <animate attributeName="width" from="0" to="42.8" dur="0.8s" begin="0.7s" fill="freeze" />
   </rect>
   <text x="460" y="260.0" class="lang-pct" dominant-baseline="central" text-anchor="end">5.1%</text>
 </g>
@@ -227,7 +227,7 @@
   <rect x="120" y="384.0" width="0" height="24" rx="4" fill="#f34b7d" opacity="0.85">
     <animate attributeName="width" from="0" to="25.5" dur="0.8s" begin="1.1s" fill="freeze" />
   </rect>
-  <text x="460" y="396.0" class="lang-pct" dominant-baseline="central" text-anchor="end">3.1%</text>
+  <text x="460" y="396.0" class="lang-pct" dominant-baseline="central" text-anchor="end">3.0%</text>
 </g>
 <g class="row" style="animation-delay: 1.2s;">
   <circle cx="30" cy="430.0" r="6" fill="#00B4AB"/>
@@ -243,7 +243,7 @@
   <text class="lang-name" x="44" y="468.0">CSS</text>
   <rect class="bar-bg" x="120" y="452.0" width="290" height="24"/>
   <rect x="120" y="452.0" width="0" height="24" rx="4" fill="#563d7c" opacity="0.85">
-    <animate attributeName="width" from="0" to="20.7" dur="0.8s" begin="1.3s" fill="freeze" />
+    <animate attributeName="width" from="0" to="20.6" dur="0.8s" begin="1.3s" fill="freeze" />
   </rect>
   <text x="460" y="464.0" class="lang-pct" dominant-baseline="central" text-anchor="end">2.5%</text>
 </g>
