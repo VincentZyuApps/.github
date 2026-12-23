@@ -33,9 +33,9 @@
 </defs>
 <rect class="bg" width="480" height="966" rx="10"/>
 <text class="header title-anim" x="20" y="30">📏 VincentZyuApps · 不同语言的代码行数排行捏</text>
-<text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 314,950 行代码（不含空行和注释）</text>
-<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-23 01:57:14 (UTC)</text>
-<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-23 09:57:14 (UTC+8)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 315,231 行代码（不含空行和注释）</text>
+<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-23 11:09:07 (UTC)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-23 19:09:07 (UTC+8)</text>
 <g class="row" style="animation-delay: 0.3s;">
   <circle cx="30" cy="126" r="6" fill="#3178c6"/>
   <text x="44" y="126" class="lang-name" dominant-baseline="central">TypeScript</text>
@@ -43,7 +43,7 @@
   <rect x="120" y="114" width="0" height="24" fill="#3178c6" rx="4" opacity="0.85">
     <animate attributeName="width" from="0" to="290" dur="0.8s" begin="0.3s" fill="freeze" />
   </rect>
-  <text x="460" y="126" class="lang-count" dominant-baseline="central" text-anchor="end">120,170</text>
+  <text x="460" y="126" class="lang-count" dominant-baseline="central" text-anchor="end">120,186</text>
 </g>
 <g class="row" style="animation-delay: 0.4s;">
   <circle cx="30" cy="160" r="6" fill="#3572A5"/>
@@ -52,7 +52,7 @@
   <rect x="120" y="148" width="0" height="24" fill="#3572A5" rx="4" opacity="0.85">
     <animate attributeName="width" from="0" to="137" dur="0.8s" begin="0.4s" fill="freeze" />
   </rect>
-  <text x="460" y="160" class="lang-count" dominant-baseline="central" text-anchor="end">57,148</text>
+  <text x="460" y="160" class="lang-count" dominant-baseline="central" text-anchor="end">57,149</text>
 </g>
 <g class="row" style="animation-delay: 0.5s;">
   <circle cx="30" cy="194" r="6" fill="#f1e05a"/>
@@ -61,7 +61,7 @@
   <rect x="120" y="182" width="0" height="24" fill="#f1e05a" rx="4" opacity="0.85">
     <animate attributeName="width" from="0" to="54" dur="0.8s" begin="0.5s" fill="freeze" />
   </rect>
-  <text x="460" y="194" class="lang-count" dominant-baseline="central" text-anchor="end">22,691</text>
+  <text x="460" y="194" class="lang-count" dominant-baseline="central" text-anchor="end">22,763</text>
 </g>
 <g class="row" style="animation-delay: 0.6s;">
   <circle cx="30" cy="228" r="6" fill="#41b883"/>
@@ -122,18 +122,18 @@
   <text x="44" y="432" class="lang-name" dominant-baseline="central">Go</text>
   <rect class="bar-bg" x="120" y="420" width="290" height="24"/>
   <rect x="120" y="420" width="0" height="24" fill="#00ADD8" rx="4" opacity="0.85">
-    <animate attributeName="width" from="0" to="20" dur="0.8s" begin="1.2s" fill="freeze" />
+    <animate attributeName="width" from="0" to="19" dur="0.8s" begin="1.2s" fill="freeze" />
   </rect>
-  <text x="460" y="432" class="lang-count" dominant-baseline="central" text-anchor="end">8,305</text>
+  <text x="460" y="432" class="lang-count" dominant-baseline="central" text-anchor="end">8,237</text>
 </g>
 <g class="row" style="animation-delay: 1.3s;">
   <circle cx="30" cy="466" r="6" fill="#e34c26"/>
   <text x="44" y="466" class="lang-name" dominant-baseline="central">HTML</text>
   <rect class="bar-bg" x="120" y="454" width="290" height="24"/>
   <rect x="120" y="454" width="0" height="24" fill="#e34c26" rx="4" opacity="0.85">
-    <animate attributeName="width" from="0" to="18" dur="0.8s" begin="1.3s" fill="freeze" />
+    <animate attributeName="width" from="0" to="19" dur="0.8s" begin="1.3s" fill="freeze" />
   </rect>
-  <text x="460" y="466" class="lang-count" dominant-baseline="central" text-anchor="end">7,869</text>
+  <text x="460" y="466" class="lang-count" dominant-baseline="central" text-anchor="end">8,129</text>
 </g>
 <g class="row" style="animation-delay: 1.4s;">
   <circle cx="30" cy="500" r="6" fill="#000080"/>
