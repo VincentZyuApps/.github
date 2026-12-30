@@ -35,8 +35,8 @@
 <rect class="bg" width="480" height="1452" rx="10"/>
 <text class="title title-anim" x="20" y="30">📊 VincentZyuApps · 不同语言的代码字节数占比捏</text>
 <text class="subtitle title-anim" style="animation-delay: 0.2s;" x="20" y="48">共 14.8 MB 代码</text>
-<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-30 13:18:18 (UTC)</text>
-<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-30 21:18:18 (UTC+8)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.3s;" x="20" y="68">Auto update: 2026-12-30 20:57:54 (UTC)</text>
+<text class="subtitle title-anim" style="animation-delay: 0.4s;" x="20" y="88">自动更新于 2026-12-31 04:57:54 (UTC+8)</text>
 <clipPath id="top-bar-clip">
   <rect x="20" y="100" width="440" height="12" rx="6"/>
 </clipPath>
@@ -195,7 +195,7 @@
   <text class="lang-name" x="44" y="298.0">JSON</text>
   <rect class="bar-bg" x="120" y="282.0" width="290" height="24"/>
   <rect x="120" y="282.0" width="0" height="24" rx="4" fill="#292929" opacity="0.85">
-    <animate attributeName="width" from="0" to="46.0" dur="0.8s" begin="0.8s" fill="freeze" />
+    <animate attributeName="width" from="0" to="46.1" dur="0.8s" begin="0.8s" fill="freeze" />
   </rect>
   <text x="460" y="294.0" class="lang-pct" dominant-baseline="central" text-anchor="end">5.3%</text>
 </g>
